@@ -99,7 +99,7 @@ em { color: var(--accent); font-style: normal; }
 .about { display: grid; grid-template-columns: 1fr 1.4fr; padding: 120px 0; }.about h2 { max-width: 620px; margin: 0 0 24px; font-size: 54px; line-height: 1.08; }.about-copy > p { max-width: 580px; color: var(--muted); line-height: 1.75; }
 .stats { display: flex; gap: 70px; margin-top: 42px; }.stats div { display: flex; flex-direction: column; }.stats strong { color: var(--accent); font-family: "Manrope", sans-serif; font-size: 38px; }.stats span { margin-top: 4px; color: var(--muted); font-size: 13px; }
 .contact { min-height: 430px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-top: 1px solid var(--line); }.contact h2 { margin: 12px 0 32px; font-size: clamp(44px, 6vw, 68px); line-height: 1.05; }
-footer { height: 110px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); }footer p { color: var(--muted); font-size: 13px; }footer div { display: flex; gap: 20px; font-size: 13px; }
+footer { height: 110px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); }footer p { color: var(--muted); font-size: 13px; }.footer-links { display: flex; align-items: center; gap: 20px; font-size: 13px; }.footer-links a { display: inline-flex; align-items: center; gap: 6px; }.footer-icon { width: 16px; height: 16px; flex: 0 0 auto; }
 
 @media (max-width: 900px) {
   .container { width: min(100% - 32px, 680px); }

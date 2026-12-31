@@ -1,186 +1,561 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Locuste Dev Studio, développeur web, designer UI/UX et expert Laravel au Sénégal. Création de sites web, applications et solutions sur mesure." />
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Locuste Dev Studio" />
-    <meta name="geo.region" content="SN" />
-    <meta name="geo.placename" content="Sénégal" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="fr_SN" />
-    <meta property="og:title" content="Locuste Dev Studio — Développeur web au Sénégal" />
-    <meta property="og:description" content="Sites web, applications Laravel et interfaces UI/UX au Sénégal." />
-    <meta name="twitter:card" content="summary" />
-    <title>Locuste Dev Studio — Développeur web &amp; Laravel au Sénégal</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Locuste Dev Studio",
-        "description": "Développeur web, designer UI/UX et développeur Laravel au Sénégal.",
-        "telephone": "+221772921270",
-        "email": "locuste.studio@outlook.com",
-        "areaServed": {
-          "@type": "Country",
-          "name": "Sénégal"
-        },
-        "knowsAbout": ["HTML", "CSS", "JavaScript", "Laravel", "PHP", "API REST", "MySQL", "UI/UX Design"]
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO principal -->
+  <title>Locuste Dev Studio — Studio de développement web &amp; applications sur mesure</title>
+  <meta name="description" content="Locuste Dev Studio, studio de développement créatif : sites web, applications sur mesure, design UI/UX et maintenance. Des idées agiles, des produits solides.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Locuste Dev Studio">
+  <link rel="canonical" href="https://locustedev-portfolio.vercel.app/">
+
+  <!-- Partage (Open Graph : Facebook, WhatsApp, LinkedIn...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Locuste Dev Studio">
+  <meta property="og:title" content="Locuste Dev Studio — Des idées agiles. Des produits solides.">
+  <meta property="og:description" content="Sites web, applications sur mesure, interfaces modernes et maintenance. Du concept au lancement, des produits rapides, fiables et sur mesure.">
+  <meta property="og:url" content="https://locustedev-portfolio.vercel.app/">
+
+  <!-- Partage (Twitter / X) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Locuste Dev Studio — Des idées agiles. Des produits solides.">
+  <meta name="twitter:description" content="Studio de développement créatif : sites web, applications sur mesure, design et accompagnement.">
+
+  <!-- Polices, styles et icône -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='8' width='32' height='32' fill='%23111a14'/%3E%3Cpath d='M9 21l4.5-10h1.2L10.2 21H9zm5.8 0l4.5-10h1.2L16 21h-1.2zm5.2.2c-1.8 0-3-1.2-3-3.1 0-2.1 1.4-3.6 3.4-3.6.8 0 1.5.2 2 .6l-.5 1c-.4-.3-.9-.5-1.5-.5-1.2 0-2 .9-2 2.3 0 1.3.7 2.1 1.9 2.1.6 0 1.2-.2 1.7-.6l.4 1c-.6.5-1.5.8-2.4.8z' fill='%239BE564'/%3E%3C/svg%3E">
+
+  <!-- Données structurées pour Google (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Locuste Dev Studio",
+      "slogan": "Des idées agiles. Des produits solides.",
+      "url": "https://locustedev-portfolio.vercel.app/",
+      "description": "Studio de développement indépendant : création de sites web, applications sur mesure, design d'interface et maintenance.",
+      "email": "locuste.studio@outlook.com",
+      "knowsAbout": [
+        "HTML", "CSS", "Bootstrap", "Tailwind CSS", "JavaScript",
+        "TypeScript", "React", "Next.js", "PHP", "Node.js",
+        "APIs REST", "Bases de données", "Git", "SEO"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services de Locuste Dev Studio",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Développement web" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Applications sur mesure" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Design & expérience" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maintenance & évolution" } }
+        ]
       }
-    </script>
-  </head>
-  <body>
-    <div class="noise" aria-hidden="true"></div>
-    <header class="nav-wrap">
-      <nav class="nav container" aria-label="Navigation principale">
-        <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-          <span class="brand-mark">L</span>
-          <span>LOCUSTE</span>
-        </a>
-        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-          <span></span><span></span>
-        </button>
-        <div class="nav-links">
-          <a href="#projets">Projets</a>
-          <a href="#services">Services</a>
-          <a href="#methode">Méthode</a>
-          <a href="#apropos">À propos</a>
-          <a class="nav-cta" href="#contact">Me contacter</a>
-        </div>
-      </nav>
-    </header>
+    }
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#accueil" aria-label="Locuste Dev Studio - Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 22L12.5 9H14.2L8.7 22H7Z" fill="#9BE564"/>
+            <path d="M13.5 22L19 9H20.7L15.2 22H13.5Z" fill="#9BE564"/>
+            <path d="M20.2 16.2L23.8 11H25.5L22.2 15.8L26 22H24.1L21.2 17.1L20.2 18.4V16.2Z" fill="#D7F7C2"/>
+          </svg>
+        </span>
+        <span class="brand-name">Locuste <span class="brand-accent">Dev Studio</span></span>
+      </a>
 
-    <main>
-      <section class="hero container" id="accueil">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Disponible pour vos projets</p>
-          <h1>Je transforme les idées en <em>expériences digitales.</em></h1>
-          <p class="hero-text">Développeur web et designer au Sénégal, je conçois des sites, interfaces et fonctionnalités backend adaptés aux besoins réels de votre activité.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projets">Voir mes projets <span>↗</span></a>
-            <a class="button button-secondary" href="#contact">Parlons-en</a>
-          </div>
-        </div>
-        <div class="hero-art" aria-label="Illustration abstraite">
-          <div class="orb orb-one"></div>
-          <div class="orb orb-two"></div>
-          <div class="code-card">
-            <div class="code-card-top"><span></span><span></span><span></span></div>
-            <div class="code-lines">
-              <i></i><i></i><i></i><i></i><i></i>
-            </div>
-          </div>
-          <div class="status-card">
-            <span class="status-dot"></span>
-            <div><small>Statut</small><strong>Création en cours</strong></div>
-          </div>
-        </div>
-      </section>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
 
-      <section class="projects container" id="projets">
-        <div class="section-heading">
-          <div>
-            <p class="section-label">Réalisations</p>
-            <h2>Des projets qui ont du sens.</h2>
-          </div>
-        </div>
-        <div class="projects-empty">
-          <span class="projects-empty-mark" aria-hidden="true">✳</span>
-          <p>Je préfère présenter des réalisations fondées sur de vrais besoins plutôt que d’inventer des projets pour remplir cette page. Cette section s’enrichira au fil de mes collaborations.</p>
-          <a href="#contact">Vous avez un besoin concret ? Parlons-en <span>↗</span></a>
-        </div>
-      </section>
-
-      <section class="services" id="services">
-        <div class="container">
-          <p class="section-label">Expertise</p>
-          <div class="services-grid">
-            <h2>Ce que je peux<br />construire pour vous.</h2>
-            <div class="service-list">
-              <article><span>01</span><div><h3>Développement web</h3><p>Sites vitrines, applications web et expériences sur mesure.</p></div></article>
-              <article><span>02</span><div><h3>UI / UX Design</h3><p>Interfaces élégantes, cohérentes et pensées pour les utilisateurs.</p></div></article>
-              <article><span>03</span><div><h3>Identité digitale</h3><p>Direction artistique et systèmes visuels prêts à évoluer.</p></div></article>
-              <article><span>04</span><div><h3>Développement backend</h3><p>Applications Laravel, API REST, PHP et gestion de bases de données MySQL.</p></div></article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="problems container" id="besoins">
-        <div class="section-heading">
-          <div>
-            <p class="section-label">Besoins concrets</p>
-            <h2>Quels défis peut-on résoudre ?</h2>
-          </div>
-        </div>
-        <div class="problem-grid">
-          <article><span>01</span><h3>Votre activité a besoin d’une présence en ligne</h3><p>Un site clair et adapté au mobile pour présenter vos services et faciliter la prise de contact.</p></article>
-          <article><span>02</span><h3>Vos tâches répétitives prennent du temps</h3><p>Une application web peut aider à organiser certaines opérations et simplifier le suivi.</p></article>
-          <article><span>03</span><h3>Vos outils doivent mieux communiquer</h3><p>Des fonctionnalités backend ou une API peuvent relier des données et services selon votre besoin.</p></article>
-        </div>
-      </section>
-
-      <section class="method" id="methode">
-        <div class="container">
-          <p class="section-label">Méthode de travail</p>
-          <div class="method-grid">
-            <div>
-              <h2>Du besoin à une solution utile.</h2>
-              <p>On avance ensemble, avec des étapes claires et des échanges réguliers.</p>
-            </div>
-            <div class="method-list">
-              <article><span>01</span><div><h3>Échange</h3><p>Comprendre votre activité, vos utilisateurs et le problème à résoudre.</p></div></article>
-              <article><span>02</span><div><h3>Cadrage</h3><p>Définir les fonctionnalités, le périmètre et les priorités.</p></div></article>
-              <article><span>03</span><div><h3>Conception &amp; développement</h3><p>Créer l’interface et construire la solution adaptée, côté frontend et backend.</p></div></article>
-              <article><span>04</span><div><h3>Vérification &amp; livraison</h3><p>Tester le résultat, intégrer vos retours et préparer la mise en ligne.</p></div></article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="about container" id="apropos">
-        <div class="about-label"><p class="section-label">À propos</p></div>
-        <div class="about-copy">
-          <h2>Une vision créative, une approche technique.</h2>
-          <p>J’allie design et développement pour donner vie à des projets cohérents du premier croquis jusqu’au dernier détail. Chaque création est unique, rapide et conçue pour durer.</p>
-          <div class="stats"><div><strong>3+</strong><span>Années d’expérience</span></div></div>
-        </div>
-      </section>
-
-      <section class="contact container" id="contact">
-        <p class="section-label">Démarrer un projet</p>
-        <h2>Vous avez une idée ?<br /><em>Construisons-la ensemble.</em></h2>
-        <div class="hero-actions">
-          <a class="button button-primary" href="mailto:locuste.studio@outlook.com">locuste.studio@outlook.com <span>↗</span></a>
-          <a class="button button-secondary" href="https://wa.me/221772921270" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="container">
-      <a class="brand" href="#accueil"><span class="brand-mark">L</span><span>LOCUSTE</span></a>
-      <p>© <span id="year"></span> Locuste Dev Studio</p>
-      <div class="footer-links">
-        <a href="mailto:locuste.studio@outlook.com">
-          <svg class="footer-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="m4.5 7 7.5 6 7.5-6" /></svg>
-          Email
-        </a>
-        <a href="https://wa.me/221772921270" target="_blank" rel="noopener noreferrer">
-          <svg class="footer-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2.25a9.75 9.75 0 0 0-8.36 14.77L2.25 21.75l4.88-1.28A9.75 9.75 0 1 0 12 2.25Z" /><path d="M8.4 7.1h.8l1.3 3.1-1.2 1.1a8 8 0 0 0 3.4 3.4l1.1-1.2 3.1 1.3v.8c0 .6-.5 1.1-1.1 1.1a9.8 9.8 0 0 1-9.8-9.8c0-.6.5-1.1 1.1-1.1h1.3Z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
-          WhatsApp
-        </a>
-        <a href="https://github.com/079-blip" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Locuste Dev Studio">
-          <svg class="footer-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297a12 12 0 0 0-3.79 23.39c.6.111.82-.261.82-.577 0-.285-.011-1.04-.016-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.238 1.84 1.238 1.071 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.304-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.652.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.221 0 4.61-2.806 5.624-5.478 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.901-.015 3.293 0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297" /></svg>
-          GitHub ↗
-        </a>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="#apropos">À propos</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small nav-cta" href="#contact">Démarrer un projet</a>
       </div>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          Studio de développement créatif
+        </p>
+        <h1 class="hero-title">
+          Des idées agiles.<br>
+          <span class="text-accent">Des produits solides.</span>
+        </h1>
+        <p class="hero-lead">
+          <strong>Locuste Dev Studio</strong> conçoit et développe des expériences numériques
+          modernes, performantes et sur mesure — du concept au lancement.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">
+            Discuter de votre projet
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#realisations">Voir nos réalisations</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">Sur mesure</span>
+            <span class="stat-label">Solutions adaptées à vos besoins</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Performance</span>
+            <span class="stat-label">Des produits rapides et fiables</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Accompagnement</span>
+            <span class="stat-label">De l'idée à la mise en ligne</span>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#services" aria-label="Défiler vers les services">
+        <span>Défiler</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Ce que nous faisons</p>
+          <h2 class="section-title">Des services pensés pour <span class="text-accent">faire grandir</span> vos projets.</h2>
+          <p class="section-lead">Nous combinons design soigné et développement robuste pour créer des produits qui ont de l'impact.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 8l2.5 2.5L7 13m4.5 0H14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="card-title">Développement web</h3>
+            <p class="card-text">Sites vitrines, applications web et interfaces modernes, conçus pour être rapides, accessibles et faciles à faire évoluer.</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M10 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Applications sur mesure</h3>
+            <p class="card-text">Des outils adaptés à votre métier : tableaux de bord, espaces clients, automatisations et solutions personnalisées.</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 2.1m11.4 5.4 2.1 2.1M3 12h3m12 0h3M4.2 16.8l2.1-2.1m11.4-5.4 2.1-2.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3 class="card-title">Design & expérience</h3>
+            <p class="card-text">Des interfaces claires et soignées qui mettent vos contenus en valeur et offrent une expérience fluide à vos utilisateurs.</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h4m-4 3h8m-8 3h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card-title">Maintenance & évolution</h3>
+            <p class="card-text">Un accompagnement durable pour faire évoluer votre produit, corriger, optimiser et ajouter de nouvelles fonctionnalités.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réalisations -->
+    <section class="section section-alt" id="realisations">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Réalisations</p>
+            <h2 class="section-title">Des projets conçus avec <span class="text-accent">exigence</span>.</h2>
+            <p class="section-lead">Quelques exemples de ce que nous pouvons construire pour vous. Chaque projet est pensé sur mesure, selon vos objectifs.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-visual project-visual-a">
+              <div class="project-visual-inner">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mock-body">
+                    <div class="mock-sidebar"></div>
+                    <div class="mock-main">
+                      <div class="mock-line mock-line-title"></div>
+                      <div class="mock-line"></div>
+                      <div class="mock-line mock-line-short"></div>
+                      <div class="mock-blocks">
+                        <div class="mock-block"></div>
+                        <div class="mock-block"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag">Application web</span>
+            </div>
+            <div class="project-body">
+              <h3 class="card-title">Plateforme métier sur mesure</h3>
+              <p class="card-text">Conception d'une interface claire pour centraliser des données, suivre l'activité et simplifier les opérations du quotidien.</p>
+              <ul class="project-meta">
+                <li>Interface</li>
+                <li>Dashboard</li>
+                <li>Performance</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-visual project-visual-b">
+              <div class="project-visual-inner">
+                <div class="mock-window mock-window-browser">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mock-body mock-body-landing">
+                    <div class="mock-hero-block"></div>
+                    <div class="mock-line mock-line-title"></div>
+                    <div class="mock-line"></div>
+                    <div class="mock-line mock-line-short"></div>
+                    <div class="mock-btn"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag">Site vitrine</span>
+            </div>
+            <div class="project-body">
+              <h3 class="card-title">Site vitrine premium</h3>
+              <p class="card-text">Un site rapide et élégant pour présenter une activité, renforcer la crédibilité et convertir les visiteurs en contacts.</p>
+              <ul class="project-meta">
+                <li>Design</li>
+                <li>Responsive</li>
+                <li>SEO</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-visual project-visual-c">
+              <div class="project-visual-inner">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mock-body mock-body-cols">
+                    <div class="mock-card-sm"></div>
+                    <div class="mock-card-sm"></div>
+                    <div class="mock-card-sm"></div>
+                    <div class="mock-list">
+                      <div class="mock-line"></div>
+                      <div class="mock-line"></div>
+                      <div class="mock-line mock-line-short"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag">Outil interne</span>
+            </div>
+            <div class="project-body">
+              <h3 class="card-title">Outil d'automatisation</h3>
+              <p class="card-text">Développement d'un outil interne pour gagner du temps, réduire les erreurs manuelles et fluidifier les processus.</p>
+              <ul class="project-meta">
+                <li>Automatisation</li>
+                <li>Sur mesure</li>
+                <li>Fiabilité</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-3px; margin-right:8px; flex-shrink:0;"><path d="M12 9v4m0 4h.01M10.3 4.5l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.7l-7.4-12.8a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Ces projets sont des exemples représentatifs. Les études de cas détaillées seront ajoutées prochainement.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section" id="apropos">
+      <div class="container about-layout">
+        <div class="about-visual">
+          <div class="about-panel">
+            <div class="about-panel-top">
+              <span class="panel-dot"></span>
+              <span class="panel-dot"></span>
+              <span class="panel-dot"></span>
+              <span class="panel-title">locuste-dev-studio</span>
+            </div>
+            <div class="about-panel-body">
+              <pre class="code-block"><code><span class="code-dim">// philosophie.ts</span>
+
+<span class="code-keyword">const</span> <span class="code-name">locuste</span> = {
+  <span class="code-prop">nom</span>: <span class="code-string">"Locuste Dev Studio"</span>,
+  <span class="code-prop">approche</span>: <span class="code-string">"agile &amp; précise"</span>,
+  <span class="code-prop">priorités</span>: [
+    <span class="code-string">"qualité"</span>,
+    <span class="code-string">"performance"</span>,
+    <span class="code-string">"clarté"</span>,
+  ],
+  <span class="code-prop">objectif</span>: <span class="code-string">"des produits qui durent"</span>,
+};
+
+<span class="code-keyword">export default</span> <span class="code-name">locuste</span>;</code></pre>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="#9BE564" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="about-badge-text">Agile par nature,<br>rigoureux par choix.</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>À propos</p>
+          <h2 class="section-title">Un studio petit par la taille, <span class="text-accent">grand par l'attention</span>.</h2>
+          <p class="about-text">
+            <strong>Locuste Dev Studio</strong> est un studio de développement indépendant qui aide les entreprises,
+            entrepreneurs et créateurs à transformer leurs idées en produits numériques fiables et élégants.
+          </p>
+          <p class="about-text">
+            Comme la locuste, nous avançons avec agilité : rapides à prototyper, précis dans l'exécution,
+            et capables de nous adapter à chaque projet. Notre priorité est simple — construire des solutions
+            utiles, performantes et durables.
+          </p>
+          <div class="about-points">
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>Code propre &amp; maintenable</h3>
+                <p>Des fondations solides pour faire évoluer votre projet sereinement.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>Communication transparente</h3>
+                <p>Un échange clair à chaque étape, sans jargon inutile.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>Orienté résultats</h3>
+                <p>Un produit pensé pour vos utilisateurs et vos objectifs concrets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences / Stack -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Compétences</p>
+          <h2 class="section-title">Une stack moderne, <span class="text-accent">choisie avec soin</span>.</h2>
+          <p class="section-lead">Nous utilisons des technologies éprouvées pour construire des produits fiables, performants et évolutifs.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="skill-category-title">Front-end</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">HTML / CSS</li>
+              <li class="skill-tag">Bootstrap</li>
+              <li class="skill-tag">Tailwind CSS</li>
+              <li class="skill-tag">JavaScript</li>
+              <li class="skill-tag">TypeScript</li>
+              <li class="skill-tag">React</li>
+              <li class="skill-tag">Next.js</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-category-title">Back-end</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">PHP</li>
+              <li class="skill-tag">Laravel</li>
+              <li class="skill-tag">Node.js</li>
+              <li class="skill-tag">APIs REST</li>
+              <li class="skill-tag">Bases de données</li>
+              <li class="skill-tag">Authentification</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-category-title">Outils &amp; méthodes</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">Responsive design</li>
+              <li class="skill-tag">Accessibilité</li>
+              <li class="skill-tag">Performance</li>
+              <li class="skill-tag">SEO</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-contact" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Contact</p>
+          <h2 class="section-title">Un projet en tête ? <span class="text-accent">Parlons-en.</span></h2>
+          <p class="section-lead">Décrivez votre besoin et nous reviendrons vers vous pour en discuter. Pas de jargon, juste une conversation claire sur votre projet.</p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7l8 6 8-6M5 19h14a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Email</span>
+                <a class="contact-detail-value" href="mailto:locuste.studio@outlook.com">locuste.studio@outlook.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Localisation</span>
+                <span class="contact-detail-value">Sénégal</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.19a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">WhatsApp</span>
+                <a class="contact-detail-value" href="https://wa.me/221772921270" target="_blank" rel="noopener noreferrer">+221 77 292 12 70</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Disponibilité</span>
+                <span class="contact-detail-value">Ouvert aux nouveaux projets</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="56dd08d8-b11d-4f68-a78e-0c96bee44462">
+            <input type="hidden" name="from_name" value="Locuste Dev Studio — Portfolio">
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;" aria-hidden="true" tabindex="-1">
+            <div class="form-field">
+              <label class="form-label" for="name">Nom</label>
+              <input class="form-input" type="text" id="name" name="name" autocomplete="name" placeholder="Votre nom" required>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="vous@exemple.com" required>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="subject">Sujet <span class="form-optional">(optionnel)</span></label>
+              <input class="form-input" type="text" id="subject" name="subject" placeholder="Ex. Site vitrine, application, refonte...">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-input form-textarea" id="message" name="message" rows="5" placeholder="Parlez-nous de votre projet..." required></textarea>
+            </div>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-full">
+              Envoyer le message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-hint">Votre message m’est envoyé directement par email.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <span class="brand-mark brand-mark-sm" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 22L12.5 9H14.2L8.7 22H7Z" fill="#9BE564"/>
+              <path d="M13.5 22L19 9H20.7L15.2 22H13.5Z" fill="#9BE564"/>
+              <path d="M20.2 16.2L23.8 11H25.5L22.2 15.8L26 22H24.1L21.2 17.1L20.2 18.4V16.2Z" fill="#D7F7C2"/>
+            </svg>
+          </span>
+          <span class="footer-name">Locuste <span class="brand-accent">Dev Studio</span></span>
+        </div>
+        <p class="footer-tagline">Des idées agiles. Des produits solides.</p>
+      </div>
+
+      <div class="footer-nav">
+        <p class="footer-heading">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <p class="footer-heading">Contact</p>
+        <ul class="footer-links">
+          <li><a href="mailto:locuste.studio@outlook.com">locuste.studio@outlook.com</a></li>
+          <li><a href="https://wa.me/221772921270" target="_blank" rel="noopener noreferrer">WhatsApp : +221 77 292 12 70</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a class="social-link" href="https://github.com/079-blip" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Locuste Dev Studio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.85.09-.66.35-1.12.64-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.95c.85 0 1.7.12 2.5.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/221772921270" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.58 15.05L2 22l5.1-1.34A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.03.8.81-2.96-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.13-1.46-.72-1.69-.8-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.97-.15.16-.3.19-.55.06-.25-.12-1.05-.38-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.3.38-.44.12-.15.16-.25.25-.42.08-.16.04-.3-.02-.42-.06-.13-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.42.06-.64.3-.22.25-.85.83-.85 2.02s.87 2.34 1 2.5c.12.16 1.7 2.6 4.13 3.65.58.25 1.03.4 1.38.5.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Locuste Dev Studio. Tous droits réservés.</p>
+      <p class="footer-made">Conçu avec soin.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
